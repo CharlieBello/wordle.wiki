@@ -1,7 +1,15 @@
-# Prueba Wiki
-### 1. Prueba de títulos y contenido
-El propósito de esta prueba es más que todo **practicar** escribir con Markdown
-$A=b_{abrir}$
-```
-int a = 25
-```js
+# Contexto del proyecto
+## Resumen General
+### Motivación
+### Justificación
+## Estructura de la documentación
+# Solución propuesta
+## Restricciones de diseño
+## Arquitectura
+## Desarrollo teórico-modular
+### Criterios de diseño
+### Gráficos UML
+# Experimentación
+## Configuración experimental
+## Resultados
+### Análisis
